@@ -14,7 +14,7 @@ pc_csv: "results/pc.csv"
 pc_plot: "results/pc_plots"
 
 # Resource files from verifybamid
-resource_files: "data/verifybamid/resource_files/dog_wgs.n3973.UU_Cfam_GSD_1.0_ROSY.20251223.snps.phased.filter.prune.vcf.gz"
+resource_files: "data/verifybamid/resource_files/dog_wgs.n3973.UU_Cfam_GSD_1.0_ROSY.20251223.snps.phased.PASS.AF.ID.filter.prune.vcf.gz"
 
 # Reference genome for canine
 reference_genome: "data/reference_genomes/UU_Cfam_GSD_1.0_ROSY/UU_Cfam_GSD_1.0_ROSY.fa.gz"
@@ -26,7 +26,7 @@ percent_aligned: 95
 mean_coverage: 20
 
 # Maximum threshold for freemix score
-freemix: 0.10
+freemix: 0.125
 
 # Minimum threshold for p-value associated with the robust Mahalanobis distance
-p_value: 0.05
+p_value: 0.01

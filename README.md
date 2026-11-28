@@ -39,8 +39,8 @@ BamCheck can be configured differently based on the user's own preferences. To c
 - reference_genome: The path to the FASTA file containing the reference genome that samples were aligned to. Defaults to `data/reference_genomes/UU_Cfam_GSD_1.0_ROSY/UU_Cfam_GSD_1.0_ROSY.fa.gz`.
 - percent_aligned: The minimum threshold for the percentage of reads that should align to the reference genome. Defaults to 95.
 - mean_coverage: The minimum threshold for the mean coverage or depth of the genome. Defaults to 20.
-- freemix: The maximum threshold for the freemix score. The freemix score is calculated by VerifyBamID and estimates intraspecies contamination. While the threshold is normally set to 0.05 for humans, this was found to be too strict for canines. Defaults to 0.10. 
-- p_value: The minimum threshold for the p-value associated with the robust Mahalanobis distance of each sample. It represents the probability that a sample belonging to the specified breed would be found at the PC coordinates of the current sample or farther. Defaults to 0.05.
+- freemix: The maximum threshold for the freemix score. The freemix score is calculated by VerifyBamID and estimates intraspecies contamination. While the threshold is normally set to 0.05 for humans, this was found to be too strict for canines. Defaults to 0.125. 
+- p_value: The minimum threshold for the p-value associated with the robust Mahalanobis distance of each sample. It represents the probability that a sample belonging to the specified breed would be found at the PC coordinates of the current sample or farther. Defaults to 0.01.
 
 **3. Running BamCheck**
 
