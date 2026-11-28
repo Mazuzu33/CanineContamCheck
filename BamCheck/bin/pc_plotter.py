@@ -2,9 +2,13 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import numpy as np
+import yaml
+
+with open("../config/config.yaml", "r") as file:
+    config = yaml.safe_load_file(file)
 
 # Import tsv file containing PC coordinates from reference panel
-ref_df = pd.read_csv("data/verifybamid/resource_files/dog_wgs.n3973.UU_Cfam_GSD_1.0_ROSY.20251223.snps.phased.filter.prune.vcf.gz.V", 
+ref_df = pd.read_csv(config["resource_files"] + ".V", 
                  sep='\t', 
                  header=None, 
                  names=["Sample Name", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10"], 
