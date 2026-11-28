@@ -27,7 +27,7 @@ reference_models = {}
 for breed, breed_df in ref_df.groupby("Breed"):
     if len(breed_df) >= 30:
         try:
-            model = MinCovDet(random_state=42).fit(breed_df[features].values)
+            model = MinCovDet(support_fraction=0.85,random_state=42).fit(breed_df[features].values)
             reference_models[breed] = model
         except ValueError:
             pass
