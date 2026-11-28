@@ -5,7 +5,7 @@ import numpy as np
 import yaml
 
 with open("../config/config.yaml", "r") as file:
-    config = yaml.safe_load_file(file)
+    config = yaml.safe_load(file)
 
 # Import tsv file containing PC coordinates from reference panel
 ref_df = pd.read_csv(config["resource_files"] + ".V", 
