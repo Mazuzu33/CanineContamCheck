@@ -5,6 +5,8 @@ tmp/
 **/data/reference_genomes/UU_Cfam_GSD_1.0_ROSY/
 **/data/reference_panels/UU_Cfam_GSD_1.0_ROSY/
 samples.csv
+# Resource files from verifybamid
+**/data/verifybamid
 # Internal Snakemake files
 .snakemake/
 # pixi environments

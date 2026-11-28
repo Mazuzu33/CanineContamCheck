@@ -12,7 +12,7 @@ CanineContamCheck is designed to work only on Linux operating systems.
 
 1. Install pixi following the installation guide (https://pixi.prefix.dev/latest/installation/)
 2. Clone the github repo
-3. Run setup.sh in your terminal. This will pull the reference genome from the Minnesota Supercomputing Institute's secondary storage.
+3. Run setup.sh in your terminal. This will pull the reference genome, reference panel, and verifybamid resource files from the Minnesota Supercomputing Institute's secondary storage.
 
 ## BamCheck
 
