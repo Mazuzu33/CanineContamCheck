@@ -1,4 +1,4 @@
-# Csv containing samplename, breed, samplepath
+# Csv containing Sample,Breed,Path
 samples_csv:  "config/samples.csv"
 
 # Output csv detailing relevant samples statistics
