@@ -2,17 +2,21 @@ import pandas as pd
 import numpy as np
 from scipy.stats import chi2
 from sklearn.covariance import MinCovDet
+import yaml
+
+with open("../config/config.yaml", "r") as file:
+    config = yaml.safe_load(file)
 
 # Import tsv file containing PC coordinates from reference panel
-ref_df = pd.read_csv("data/verifybamid/resource_files/dog_wgs.n3973.UU_Cfam_GSD_1.0_ROSY.20251223.snps.phased.filter.prune.vcf.gz.V", 
+ref_df = pd.read_csv(config["resource_files"] + ".V", 
                  sep='\t', 
                  header=None, 
-                 names=["Sample Name", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10"], 
+                 names=["Sample", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10"], 
                  usecols=range(11)
 )
 
 # Create a new column identifying the breed of the dog
-ref_df["Breed"] = ref_df["Sample Name"].str.split("#").str[0]
+ref_df["Breed"] = ref_df["Sample"].str.split("#").str[0]
 
 # Import csv file containing PC coordinates from new samples, with breed already included
 new_df = pd.read_csv(snakemake.input[0])

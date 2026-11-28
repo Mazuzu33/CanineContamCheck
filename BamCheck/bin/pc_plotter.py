@@ -11,12 +11,12 @@ with open("../config/config.yaml", "r") as file:
 ref_df = pd.read_csv(config["resource_files"] + ".V", 
                  sep='\t', 
                  header=None, 
-                 names=["Sample Name", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10"], 
+                 names=["Sample", "PC1", "PC2", "PC3", "PC4", "PC5", "PC6", "PC7", "PC8", "PC9", "PC10"], 
                  usecols=range(11)
 )
 
 # Create a new column identifying the breed of the dog
-ref_df["Breed"] = ref_df["Sample Name"].str.split("#").str[0]
+ref_df["Breed"] = ref_df["Sample"].str.split("#").str[0]
 
 # Create a new column identifying the points as reference points
 ref_df["Type"] = "Reference"
@@ -45,7 +45,7 @@ fig = px.scatter_3d(
     color="Breed",
     color_discrete_map=color_map,
     hover_data = {
-        "Sample Name": True,
+        "Sample": True,
         "Breed": True,
         "Type": True,
         "PC1": True,
