@@ -30,8 +30,8 @@ for file in gvcf_files:
        samplename = file.name.split(".")[0]
        samples_data.append(
               {
-                     "samplename": samplename,
-                     "samplepath": str(file)
+                     "Sample": samplename,
+                     "Path": str(file)
               }
        )
 

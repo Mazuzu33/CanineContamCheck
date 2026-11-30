@@ -30,9 +30,9 @@ for file in bam_files:
        samplename = file.name.split(".")[0]
        samples_data.append(
               {
-                     "samplename": samplename,
-                     "breed": "",
-                     "samplepath": str(file)
+                     "Sample": samplename,
+                     "Breed": "",
+                     "Path": str(file)
               }
        )
 
