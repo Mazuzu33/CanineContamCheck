@@ -20,7 +20,7 @@ CanineContamCheck is designed to work only on Linux operating systems.
 
 BamCheck expects an input CSV file with column headers Sample, Breed, and Path. This information should be entered on a new row for each sample.
 ```
-samplename,breed,samplepath
+Sample,Breed,Path
 SampleA,dobp,/path/to/bam/or/cram
 ```
 The breed should be a standardized abbreviation as specified by this document (https://docs.google.com/spreadsheets/d/1hOFzJQtt-7muhVQqF6XZjY-MHX9g5OzZaSThv7SWPqM/edit?gid=0#gid=0). Note that the path to the BAM or CRAM file can either be absolute or relative to the BamCheck directory.
@@ -62,7 +62,7 @@ BamCheck's secondary output are the PCA plots located in the directory specified
 
 GvcfCheck expects an input CSV file with column headers Sample and Path. This information should be entered on a new row for each sample.
 ```
-samplename,samplepath
+Sample,Breed,Path
 SampleA,/path/to/gvcf
 ```
 Note that the path to the GVCF file can either be absolute or relative to the GvcfCheck directory.
