@@ -21,11 +21,11 @@ new_df = pd.read_csv(snakemake.input[0])
 features = ["PC1", "PC2", "PC3"]
 n_dimensions = len(features)
 
-# Build reference models, only for breeds with >= 50 dogs
+# Build reference models, only for breeds with >= 200 dogs
 reference_models = {}
 
 for breed, breed_df in ref_df.groupby("Breed"):
-    if len(breed_df) >= 50:
+    if len(breed_df) >= 200:
         try:
             model = MinCovDet(support_fraction=0.975, random_state=42).fit(breed_df[features].values)
             reference_models[breed] = model

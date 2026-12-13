@@ -52,7 +52,7 @@ BamCheck's main output is the CSV file specified by contam_csv, which will list 
 - LOW PERCENT ALIGNED: Sample failed the percent_aligned threshold.
 - LOW MEAN COVERAGE: Sample failed the mean_coverage threshold.
 - FREEMIX CONTAMINATION: Sample failed the freemix threshold.
-- BREED MISMATCH: Sample failed the p_value threshold. Note, the p-value is only calculated for breeds with >= 50 samples in the reference panel. The rest of the breeds will require visual inspection to determine breed mismatches.
+- BREED MISMATCH: Sample failed the p_value threshold. Note, the p-value is only calculated for breeds with >= 200 samples in the reference panel. The rest of the breeds will require visual inspection to determine breed mismatches. Even so, visual inspection should be done on all samples anyway, since this is a work in progress feature.
 
 BamCheck's secondary output are the PCA plots located in the directory specified by pc_csv. A PCA plot will be generated for each unique breed in the input CSV file, as long as the breed is also present in the reference panel. The output HTML file will be named pc_{breed-abbreviation}.html. By opening this file in a web browser, you can manually identify breed mismatches. Blue dots correspond to the breed in question, whereas gray dots correspond to all other breeds. A black outline around a blue dot specifies that it came from a sample in the input CSV file. If such a dot is far enough away from all other blue dots, than it can be tenatively concluded that the sample's breed is incorrect.
 
