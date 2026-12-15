@@ -25,8 +25,8 @@ set-resources:
     # On average, aftag takes around 16GB of memory. A max memory of 48GB is set.
     mem_mb: 48000
   bcfstats:
-    # On average, bcfstats takes around 30 minutes to run. A max runtime of 2 hours is set.
-    runtime: 120
+    # On average, bcfstats takes around 30 minutes to run. A max runtime of 4 hours is set.
+    runtime: 240
     # On average, bcfstats takes around 10GB of memory. A max memory of 40GB is set.
     mem_mb: 40000
     # Specify 8 threads to increase speed
