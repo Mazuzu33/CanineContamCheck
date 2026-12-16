@@ -20,10 +20,10 @@ min_indels: 1240778
 max_indels: 2476461
 
 # Minimum threshold for Ts/Tv ratio
-min_tstv: 1.729
+min_tstv: 1.779
 
 # Maximum threshold for Ts/Tv ratio
-max_tstv: 2.104
+max_tstv: 1.954
 
 # Maximum threshold for CHARR
 charr: 0.03
